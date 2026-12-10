@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    FLEX_APP1_V: 0.74219
+  response: 7E80562091402F8
+- expected_values:
+    FLEX_APP1_V: 1.3877
+  response: 7E805620914058D
+- expected_values:
+    FLEX_APP1_V: 1.50488
+  response: '7E8056209140605'
+- expected_values:
+    FLEX_APP1_V: 1.53418
+  response: '7E8056209140623'
+- expected_values:
+    FLEX_APP1_V: 1.55859
+  response: 7E805620914063C
+- expected_values:
+    FLEX_APP1_V: 1.56152
+  response: 7E805620914063F
+- expected_values:
+    FLEX_APP1_V: 1.56348
+  response: '7E8056209140641'
+- expected_values:
+    FLEX_APP1_V: 1.60742
+  response: 7E805620914066E
+- expected_values:
+    FLEX_APP1_V: 1.61719
+  response: '7E8056209140678'
+- expected_values:
+    FLEX_APP1_V: 1.69531
+  response: 7E80562091406C8
