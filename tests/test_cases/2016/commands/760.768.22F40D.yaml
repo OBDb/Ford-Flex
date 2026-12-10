@@ -1,0 +1,23 @@
+command_id: 760.768.22F40D
+test_cases:
+- expected_values:
+    FLEX_VSS_760: 118
+  response: 7680462F40D76
+- expected_values:
+    FLEX_VSS_760: 120
+  response: 7680462F40D78
+- expected_values:
+    FLEX_VSS_760: 127
+  response: 7680462F40D7F
+- expected_values:
+    FLEX_VSS_760: 130
+  response: 7680462F40D82
+- expected_values:
+    FLEX_VSS_760: 131
+  response: 7680462F40D83
+- expected_values:
+    FLEX_VSS_760: 133
+  response: 7680462F40D85
+- expected_values:
+    FLEX_VSS_760: 135
+  response: 7680462F40D87
